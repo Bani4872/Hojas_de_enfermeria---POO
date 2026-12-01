@@ -1,0 +1,12 @@
+name: hojas_core
+description: >-
+  Núcleo de la app Hojas de Enfermería: modelos clínicos, cálculos,
+  validaciones, plantillas y transferencia. Dart puro, sin Flutter.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.5.0
+
+dev_dependencies:
+  test: ^1.25.0
