@@ -1,0 +1,7 @@
+# Redacción del Proceso Metodológico
+
+El desarrollo de esta entrega del sistema **Hojas de Enfermería - POO** se gestionó mediante una metodología ágil dividida en **dos sprints semanales** durante el mes de noviembre, tomando como base los Requisitos Funcionales y No Funcionales previamente definidos, los cuales permanecieron sin modificaciones para garantizar la estabilidad del alcance.
+
+Durante el **Primer Sprint**, **Ramírez Elliott** lideró el refinamiento arquitectónico mediante la elaboración de los diagramas de casos de uso, la afinación de los diagramas de clases y la redacción de sus definiciones formales. De manera paralela, **Salazar Javier** y **Matu Leonardo** iniciaron la construcción de la aplicación empleando técnicas de desarrollo ágil asistido por inteligencia artificial para traducir el modelo orientado a objetos en código funcional dentro del repositorio de GitHub.
+
+En el **Segundo Sprint**, **Salazar Javier** y **Matu Leonardo** completaron la codificación de los módulos de la aplicación y llevaron a cabo la comprobación exhaustiva, depuración y validación del código generado para asegurar el cumplimiento de los requisitos. Finalmente, **Mondragón Diego** brindó soporte continuo en la documentación del proyecto, integrando los artefactos técnicos, documentando el proceso, estructurando las bitácoras de seguimiento y actualizando las métricas de contribución individual para el cierre de la entrega.
